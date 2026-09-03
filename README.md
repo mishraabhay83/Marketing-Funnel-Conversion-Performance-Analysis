@@ -1,4 +1,4 @@
-# 📊 Marketing Funnel & ConversionPerformance Analysis
+# 📊 Marketing Funnel & Conversion Performance Analysis
 
 An advanced analytics pipeline designed to evaluate user journeys, uncover drop-off points, and boost conversion efficiency.
 
