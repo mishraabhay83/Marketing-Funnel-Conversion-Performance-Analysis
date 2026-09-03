@@ -29,12 +29,14 @@ FUTURE_DS_03/
 ├── task3_Funnel.py              # Main execution script
 ├── task3_funnel_dashboard.png   # Generated visualization output
 └── README.md                    # Documentation
+```
 
 ---
 
 ## 🚀 Quick Setup & Execution
-# 1. Clone the repository
+
 ```bash
+# 1. ** Clone the repository:**
 git clone [https://github.com/mishraabhay83/FUTURE_DS_03.git](https://github.com/mishraabhay83/FUTURE_DS_03.git)
 ```
 ## 📂 Navigate to directory
