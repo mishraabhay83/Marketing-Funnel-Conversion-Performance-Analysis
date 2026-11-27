@@ -37,7 +37,7 @@ This project processes engagement metrics across critical milestone stages of a 
 
 ```bash
 # 1. ** Clone the repository:**
-git clone [https://github.com/mishraabhay83/FUTURE_DS_03.git](https://github.com/mishraabhay83/Marketing Funnel & Conversion Performance Analysis.git)
+(https://github.com/mishraabhay83/Marketing Funnel & Conversion Performance Analysis.git)
 ```
 ## 📂 Navigate to directory
 ```bash
