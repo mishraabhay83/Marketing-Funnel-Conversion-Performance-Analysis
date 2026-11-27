@@ -18,7 +18,7 @@ This project processes engagement metrics across critical milestone stages of a 
 ---
 
 ## 📈 Dashboard Preview
-![ Marketing Funnel & Conversion Performance Analysis Dashboard](task3_funnel_dashboard.png)
+![ Marketing Funnel & Conversion Performance Analysis Dashboard](funnel_dashboard.png)
 
 ---
 
@@ -37,7 +37,7 @@ This project processes engagement metrics across critical milestone stages of a 
 
 ```bash
 # 1. ** Clone the repository:**
-git clone [https://github.com/mishraabhay83/FUTURE_DS_03.git](https://github.com/mishraabhay83/FUTURE_DS_03.git)
+git clone [https://github.com/mishraabhay83/FUTURE_DS_03.git](https://github.com/mishraabhay83/Marketing Funnel & Conversion Performance Analysis.git)
 ```
 ## 📂 Navigate to directory
 ```bash
