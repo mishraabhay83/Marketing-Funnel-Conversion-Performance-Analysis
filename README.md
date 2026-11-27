@@ -18,16 +18,16 @@ This project processes engagement metrics across critical milestone stages of a 
 ---
 
 ## 📈 Dashboard Preview
-![Task 3 Dashboard](task3_funnel_dashboard.png)
+![ Marketing Funnel & Conversion Performance Analysis Dashboard](task3_funnel_dashboard.png)
 
 ---
 
 ## 📂 Repository Structure
 ```text
-FUTURE_DS_03/
+ Marketing Funnel & Conversion Performance Analysis
 │
-├── task3_Funnel.py              # Main execution script
-├── task3_funnel_dashboard.png   # Generated visualization output
+├── Funnel.py              # Main execution script
+├── Funnel_dashboard.png   # Generated visualization output
 └── README.md                    # Documentation
 ```
 
@@ -41,7 +41,7 @@ git clone [https://github.com/mishraabhay83/FUTURE_DS_03.git](https://github.com
 ```
 ## 📂 Navigate to directory
 ```bash
-cd FUTURE_DS_03
+cd  Marketing Funnel & Conversion Performance Analysis
 ```
 
 ## ⚙️ Install required packages
@@ -51,5 +51,5 @@ pip install pandas numpy matplotlib seaborn
 
 ## 🚀 Run the script
 ```bash
-python task3_Funnel.py
+python Funnel.py
 ```
